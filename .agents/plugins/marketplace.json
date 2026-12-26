@@ -1,0 +1,20 @@
+{
+  "name": "fuze5k-plugins",
+  "interface": {
+    "displayName": "Fuze5k Plugins"
+  },
+  "plugins": [
+    {
+      "name": "thread-tasks",
+      "source": {
+        "source": "local",
+        "path": "./plugins/thread-tasks"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

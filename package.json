@@ -1,0 +1,10 @@
+{
+  "name": "thread-tasks",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test:thread-tasks": "node --check plugins/thread-tasks/panel.js && python3 -B -m unittest discover -s tests/thread-tasks -v",
+    "test": "npm run test:thread-tasks",
+    "package": "python3 -B tests/thread-tasks/package_plugin.py"
+  }
+}
