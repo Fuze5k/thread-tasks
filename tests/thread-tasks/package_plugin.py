@@ -7,7 +7,7 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 ROOT = Path(__file__).resolve().parents[2]
 PLUGIN = ROOT / "plugins/thread-tasks"
 FILES = [
-    ".codex-plugin/plugin.json", "PRIVACY.md", "README.md", "assets/icon.png",
+    ".codex-plugin/plugin.json", "LICENSE", "PRIVACY.md", "README.md", "assets/icon.png",
     "plugin.json", "mcp.json", "panel.html", "panel.js", "server.py", "store.py", "view.py",
     "skills/track-tasks/SKILL.md", "skills/track-tasks/agents/openai.yaml",
 ]
@@ -18,7 +18,7 @@ def build(out):
     archive = out / ("thread-tasks-" + manifest["version"] + ".zip")
     out.mkdir(parents=True, exist_ok=True)
     with ZipFile(archive, "w") as package:
-        for name in sorted(FILES + (["LICENSE"] if (PLUGIN / "LICENSE").exists() else [])):
+        for name in sorted(FILES):
             file = PLUGIN / name
             if not file.is_file() or file.resolve() != file:
                 raise ValueError(f"Expected a regular file: {name}")

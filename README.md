@@ -36,3 +36,7 @@ The plugin stores one plain-text JSON history per chat in `~/.thread-tasks/`. No
 [Plugin guide](plugins/thread-tasks/README.md) · [Privacy and data removal](plugins/thread-tasks/PRIVACY.md) · [Security](SECURITY.md) · [Testing](CONTRIBUTING.md)
 
 Thread Tasks is an independent plugin by [Fuze5k](https://github.com/Fuze5k), distributed through this repository's marketplace.
+
+## License
+
+[MIT](LICENSE) © 2026 Fuze5k.

@@ -1,7 +1,8 @@
 {
   "name": "thread-tasks",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "test:thread-tasks": "node --check plugins/thread-tasks/panel.js && python3 -B -m unittest discover -s tests/thread-tasks -v",
     "test": "npm run test:thread-tasks",

@@ -23,3 +23,7 @@ Codex starts `python3 -I -B` with this package's `server.py` over standard input
 Read and write access is limited by design to the installed package and the local task files described in [Privacy](PRIVACY.md). Task histories are outside the working directory. The plugin reads no conversation log or project file. It sends no direct network requests.
 
 [Project and installation](https://github.com/Fuze5k/thread-tasks) · [Report a problem](https://github.com/Fuze5k/thread-tasks/issues)
+
+## License
+
+[MIT](LICENSE) © 2026 Fuze5k.
